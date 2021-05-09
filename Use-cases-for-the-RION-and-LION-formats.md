@@ -82,4 +82,6 @@ Using LIONs table instead of an array, the same data can be stored much more eff
         ),
      )
 
-With this kind of storage, only 2 instead of 8 references are needed, so we only need 70 bytes and the overhead of storing the column names is now only 21 bytes.
+With this kind of storage, only 2 instead of 8 references are needed, so we only need 70 bytes and the overhead of storing the column names is now only 21 bytes, and as before, the overhead percentage decreases if a block containt more rows.
+
+I think the increased flexibility e.g. (schema-less storage support) outweighs the storage overhead in many cases.
